@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+    <section class = "hero">
+        <div class = "hero-content">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CinePicks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="hero">
+
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1 class="logo">CinePicks</h1>
+      <p class="tagline">handpicked films from the archives</p>
+      <p class="subtag">stories that rewire your brain.</p>
+    </div>
+  </div>
+</section>
+<h2 class="section-title">🔥 Trending Movies🔥</h2>
+
+
+<section class="filter">
+  <button onclick="filterMovies('All')">All</button>
+  <button onclick="filterMovies('Action')">Action</button>
+  <button onclick="filterMovies('Drama')">Drama</button>
+  <button onclick="filterMovies('Comedy')">Comedy</button>
+  <button onclick="filterMovies('Romance')">Romance</button>
+  <button onclick="filterMovies('Sci-Fi')">Sci-Fi</button>
+  <button onclick="filterMovies('Bollywood')">Bollywood</button>
+</section>
+
+<div class = "search">
+    <input type = "text" placeholder = "Search here :)" onkeyup = "searchMovies(this.value)">
+</input>
+</div>
+
+<section class="movies" id="movieList">
+
+  <div class="card" data-genre="Action">
+    <img src="https://m.media-amazon.com/images/I/81xTx-LxAPL.jpg">
+    <h3>Inception</h3>
+    <p class="genre">Action | 2010</p>
+    <p>A thief who steals corporate secrets through dream-sharing.</p>
+  </div>
+
+  <div class="card" data-genre="Drama">
+    <img src="https://m.media-amazon.com/images/I/71niXI3lxlL.jpg">
+    <h3>Forrest Gump</h3>
+    <p class="genre">Drama | 1994</p>
+    <p>The story of a man with a low IQ who lived extraordinary life.</p>
+  </div>
+
+  <div class="card" data-genre="Sci-Fi">
+    <img src="https://m.media-amazon.com/images/I/81Zt42ioCgL.jpg">
+    <h3>Interstellar</h3>
+    <p class="genre">Sci-Fi | 2014</p>
+    <p>A team travels through a wormhole in space.</p>
+  </div>
+  <div class="card" data-genre="Action">
+  <img src="https://m.media-amazon.com/images/I/81xTx-LxAPL.jpg">
+  <h3>Inception</h3>
+  <p class="genre">Action | Sci-Fi | 2010</p>
+  <p>A thief enters dreams to steal secrets.</p>
+</div>
+
+<div class="card" data-genre="Sci-Fi">
+  <img src="https://m.media-amazon.com/images/I/81Zt42ioCgL.jpg">
+  <h3>Interstellar</h3>
+  <p class="genre">Sci-Fi | Drama | 2014</p>
+  <p>A journey beyond space and time.</p>
+</div>
+
+<div class="card" data-genre="Drama">
+  <img src="https://m.media-amazon.com/images/I/71niXI3lxlL.jpg">
+  <h3>Forrest Gump</h3>
+  <p class="genre">Drama | 1994</p>
+  <p>Life is like a box of chocolates.</p>
+</div>
+<div class="card" data-genre="Bollywood">
+  <img src="https://m.media-amazon.com/images/I/91zj+8pG1HL.jpg">
+  <h3>3 Idiots</h3>
+  <p class="genre">Comedy | Drama | 2009</p>
+  <p>A story about friendship and pressure.</p>
+</div>
+
+<div class="card" data-genre="Bollywood">
+  <img src="https://m.media-amazon.com/images/I/81Rzv7W+eKL.jpg">
+  <h3>PK</h3>
+  <p class="genre">Comedy | Drama | 2014</p>
+  <p>An alien questions social beliefs.</p>
+</div>
+
+<div class="card" data-genre="Bollywood">
+  <img src="https://m.media-amazon.com/images/I/71qV0Kp7vAL.jpg">
+  <h3>Yeh Jawaani Hai Deewani</h3>
+  <p class="genre">Romance | Drama | 2013</p>
+  <p>Friendship, dreams, and love.</p>
+</div>
+
+<div class="card" data-genre="Bollywood">
+  <img src="https://m.media-amazon.com/images/I/81vG7d2f2TL.jpg">
+  <h3>Dangal</h3>
+  <p class="genre">Drama | Sports | 2016</p>
+  <p>A father trains his daughters.</p>
+</div>
+
+
+</section>
+
+<script src="loigc.js"></script>
+</body>
+</html>
